@@ -1,4 +1,4 @@
-use egui::{Color32, CornerRadius, Stroke, Visuals};
+use egui::{Color32, Rounding, Stroke, Visuals};
 
 pub const BG_WORKSPACE: Color32 = Color32::from_rgb(0x0E, 0x0E, 0x10);
 pub const SURFACE_PANEL: Color32 = Color32::from_rgba_premultiplied(0x1C, 0x1C, 0x20, 224);
@@ -15,10 +15,10 @@ pub fn apply_pro_dark_theme(ctx: &egui::Context) {
     v.panel_fill = BG_WORKSPACE;
     v.window_fill = SURFACE_PANEL;
     v.window_stroke = Stroke::new(1.0, HAIRLINE);
-    v.window_corner_radius = CornerRadius::same(22);
+    v.window_rounding = Rounding::same(22.0);
     v.widgets.inactive.bg_fill = SURFACE_CARD;
     v.widgets.inactive.bg_stroke = Stroke::new(1.0, HAIRLINE);
-    v.widgets.inactive.corner_radius = CornerRadius::same(12);
+    v.widgets.inactive.rounding = Rounding::same(12.0);
     v.widgets.hovered.bg_fill = SURFACE_HIGH;
     v.widgets.active.bg_fill = APPLE_BLUE;
     v.selection.bg_fill = APPLE_BLUE;

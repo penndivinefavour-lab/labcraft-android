@@ -142,7 +142,8 @@ impl LabCraftApp {
 
     fn draw_workspace_canvas(&mut self, ui: &mut egui::Ui) {
         let avail = ui.available_rect_before_wrap();
-        let (rect, response) = ui.allocate_rect(avail, Sense::click_and_drag());
+        let response = ui.allocate_rect(avail, Sense::click_and_drag());
+        let rect = response.rect;
         let painter = ui.painter_at(rect);
 
         painter.rect_filled(rect, 0.0, BG_WORKSPACE);
